@@ -1,4 +1,4 @@
-# ECO346 Assignment 2 (Fall 2026), Section B
+# ECO346 Assignment 2 
 
 **Name:** Uswah Zahid  
 **Registration number:** FA24-BED-076  
